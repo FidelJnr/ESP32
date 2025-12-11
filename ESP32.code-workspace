@@ -1,0 +1,12 @@
+{
+	"folders": [
+		{
+			"path": "../Practica2"
+		},
+		{
+			"name": "ESP32",
+			"path": "."
+		}
+	],
+	"settings": {}
+}
